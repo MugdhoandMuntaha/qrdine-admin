@@ -1,6 +1,6 @@
 # QR Dine — Restaurant Admin Panel
 
-Restaurant operations portal featuring Apple Liquid Glass UI, Overview, Menu Studio, Visual Floor Plan & QR manager, Reservations, Inventory, Analytics, CRM/Loyalty, Email Center, Marketing, and Billing.
+Restaurant operations portal with Supabase Auth (login, signup, magic link & callback), Apple Liquid Glass UI, Overview, Menu Studio, Visual Floor Plan & QR manager, Reservations, Inventory, Analytics, CRM/Loyalty, Email Center, Marketing, and Billing.
 
 > Standalone build of `apps/admin` from the [qrdine_bd](https://github.com/MugdhoandMuntaha/qrdine_bd) monorepo. Includes bundled `@qrdine/ui` at `./packages/ui` so it installs and builds independently (e.g. on Vercel).
 
